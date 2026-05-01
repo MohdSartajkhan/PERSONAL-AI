@@ -254,5 +254,5 @@ export const resumeReview = async (req, res) => {
       message: "Failed to review resume. Check server console.",
     });
   }
-};
+}
 

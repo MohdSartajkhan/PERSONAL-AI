@@ -9,7 +9,7 @@ const userRouter = express.Router()
 
 userRouter.get('/get-user-creations',auth,getUserCreations);
 userRouter.get('/get-published-creations',auth,getPublishedCreations);
-userRouter.get('/toggle-like-creations',auth, toggleLikeCreations);
+userRouter.post('/toggle-like-creations', auth, toggleLikeCreations);
 
 
 export default userRouter;

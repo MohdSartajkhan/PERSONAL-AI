@@ -25,8 +25,6 @@ export const getPublishedCreations=async(req,res)=>{
     }
 }
 
-
-
 export const toggleLikeCreations=async(req,res)=>{
     try{
         const {userId}=req.auth();
